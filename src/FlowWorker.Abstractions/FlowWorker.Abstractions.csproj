@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <Authors>QueueFlow</Authors>
+    <PackageId>FlowWorker.Abstractions</PackageId>
+    <Description>Core abstractions for the FlowWorker message processing framework.</Description>
+    <PackageTags>worker;messaging;abstractions</PackageTags>
+  </PropertyGroup>
+</Project>
